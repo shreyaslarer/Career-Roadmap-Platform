@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', system-ui, sans-serif;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-full text-sm font-medium transition-colors focus-visible:outline-none disabled:opacity-50 disabled:pointer-events-none;
+}
+
+.btn-primary {
+  @apply btn bg-primary-600 text-white hover:bg-primary-700 px-4 py-2;
+}
+
+.btn-secondary {
+  @apply btn bg-gray-100 text-gray-900 hover:bg-gray-200 px-4 py-2;
+}
+
+.btn-outline {
+  @apply btn border border-primary-300 text-primary-700 hover:bg-primary-50 px-4 py-2;
+}
+
+.btn-accent {
+  @apply btn bg-accent-500 text-white hover:bg-accent-600 px-4 py-2;
+}
+
+.card {
+  @apply bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden;
+}
+
+.card-hover {
+  @apply card hover:shadow-lg hover:-translate-y-1 transition-all duration-300;
+}
+
+.input {
+  @apply flex h-10 w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+/* Increased padding so text never overlaps with absolute-positioned icons */
+.input-with-icon {
+  @apply input pl-14 pr-3;
+}
+
+.input-with-icon-right {
+  @apply input pl-3 pr-12;
+}
+
+.input-with-icons {
+  @apply input pl-14 pr-12;
+}
+
+/* Nicer spacing: push placeholder text a bit further right when shown */
+.input-with-icon:placeholder-shown {
+  text-indent: 0.5rem; /* extra gap from the icon */
+}
+
+.input-with-icons:placeholder-shown {
+  text-indent: 0.5rem; /* extra gap from the icon */
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+}
+
+.badge-primary {
+  @apply badge bg-blue-100 text-blue-800;
+}
+
+.badge-secondary {
+  @apply badge bg-gray-100 text-gray-800;
+}
+
+.badge-success {
+  @apply badge bg-green-100 text-green-800;
+}
+
+.badge-warning {
+  @apply badge bg-yellow-100 text-yellow-800;
+}
+
+.badge-error {
+  @apply badge bg-red-100 text-red-800;
+}
+
+.gradient-text {
+  @apply bg-gradient-to-r from-primary-600 to-primary-800 bg-clip-text text-transparent;
+}
+
+/* New styles for the educational platform design */
+.course-card {
+  @apply bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden transition-all duration-300 hover:shadow-md;
+}
+
+.course-card-image {
+  @apply w-full h-40 object-cover;
+}
+
+.instructor-card {
+  @apply flex flex-col items-center text-center p-4;
+}
+
+.instructor-image {
+  @apply w-24 h-24 rounded-full object-cover mb-3;
+}
+
+.stats-section {
+  @apply bg-primary-600 text-white py-12;
+}
+
+/* eCoach specific styles */
+.ecoach-header {
+  @apply bg-white py-4 shadow-sm;
+}
+
+.ecoach-hero {
+  @apply bg-white py-16 md:py-24;
+}
+
+.ecoach-section {
+  @apply py-16;
+}
+
+.ecoach-card {
+  @apply rounded-xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-md transition-all;
+}
+
+.ecoach-footer {
+  @apply bg-gray-900 text-white py-12;
+}
+
+/* Blob animations */
+@keyframes blob {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+}
+
+.animate-blob {
+  animation: blob 7s infinite;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+/* Floating animations */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Gradient backgrounds */
+.bg-gradient-modern {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.bg-gradient-blue {
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+}
+
+/* Modern shadows */
+.shadow-modern {
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.shadow-modern-lg {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
